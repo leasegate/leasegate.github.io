@@ -2,9 +2,23 @@
   "format" : 1,
   "app" : "io.github.cdpai:netrec",
   "channels" : {
-    "beta" : "0.3-beta.1"
+    "beta" : "0.3-beta.1",
+    "stable" : "0.3"
   },
   "releases" : [ {
+    "version" : "0.3",
+    "released" : "2026-12-02T09:59:15Z",
+    "exe" : {
+      "windows-x86_64" : {
+        "sha256" : "08a04b0669c0af6bc31e0fb64f1dba9330f1533a8b8d1accbe9c27ce4b52c6ab",
+        "urls" : [ "https://github.com/cdpai/netrec/releases/download/v0.3/netrec.exe" ]
+      },
+      "macos-universal" : {
+        "sha256" : "a2d9e243d29b303f03c8b7c548f48e941faeba4248142d88ff1c542277376d34",
+        "urls" : [ "https://github.com/cdpai/netrec/releases/download/v0.3/netrec" ]
+      }
+    }
+  }, {
     "version" : "0.3-beta.1",
     "released" : "2026-10-26T12:11:41Z",
     "exe" : {

@@ -3,9 +3,26 @@
   "app" : "io.github.cdpai:cdpgate",
   "channels" : {
     "beta" : "0.2.2-beta.1",
-    "stable" : "0.2.3"
+    "stable" : "0.2.4"
   },
   "releases" : [ {
+    "version" : "0.2.4",
+    "released" : "2026-12-08T19:51:02Z",
+    "exe" : {
+      "windows-x86_64" : {
+        "sha256" : "3c8a3d78122f93e96df30216d7530f60e006d6d9a328ba998a76aa35dea634ca",
+        "urls" : [ "https://github.com/cdpai/gate/releases/download/v0.2.4/cdpgate.exe" ]
+      },
+      "macos-arm64" : {
+        "sha256" : "123ad57ae88d9a0e01d76333246d38b349ff0e270441600cd04be12b18749016",
+        "urls" : [ "https://github.com/cdpai/gate/releases/download/v0.2.4/cdpgate-macos-arm64" ]
+      },
+      "macos-x86_64" : {
+        "sha256" : "2f282b07436760c7258840e3e1b8abd383dd98b41108bcf4b1563176111d54cf",
+        "urls" : [ "https://github.com/cdpai/gate/releases/download/v0.2.4/cdpgate-macos-x86_64" ]
+      }
+    }
+  }, {
     "version" : "0.2.3",
     "released" : "2026-11-10T22:01:23Z",
     "exe" : {

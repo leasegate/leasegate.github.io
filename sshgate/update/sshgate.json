@@ -3,18 +3,9 @@
   "app" : "io.github.leasegate:sshgate",
   "channels" : {
     "beta" : "0.2.1-beta.2",
-    "stable" : "0.4"
+    "stable" : "0.2.1"
   },
   "releases" : [ {
-    "version" : "0.4",
-    "released" : "2026-12-10T13:45:56Z",
-    "exe" : {
-      "windows-x86_64" : {
-        "sha256" : "cea9e2aeb0cd8b9a2f5476b729fb808d3f09b3dfc2b4b79f0f238b19be2ed8e9",
-        "urls" : [ "https://github.com/leasegate/sshgate/releases/download/v0.4/sshgate.exe" ]
-      }
-    }
-  }, {
     "version" : "0.2.1",
     "released" : "2026-10-21T13:21:40Z",
     "exe" : {

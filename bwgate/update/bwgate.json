@@ -3,9 +3,18 @@
   "app" : "io.github.leasegate:bwgate",
   "channels" : {
     "beta" : "0.2.1-beta.1",
-    "stable" : "0.2.1"
+    "stable" : "0.4.3"
   },
   "releases" : [ {
+    "version" : "0.4.3",
+    "released" : "2026-12-10T23:32:38Z",
+    "exe" : {
+      "windows-x86_64" : {
+        "sha256" : "110d6ce37d2813ee69b01f09f9223d3335fd6a69f2f5fe48ca78b9ff10595131",
+        "urls" : [ "https://github.com/leasegate/bwgate/releases/download/v0.4.3/bwgate.exe" ]
+      }
+    }
+  }, {
     "version" : "0.2.1",
     "released" : "2026-10-21T13:22:57Z",
     "exe" : {

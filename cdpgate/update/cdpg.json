@@ -3,9 +3,22 @@
   "app" : "io.github.cdpai:cdpg",
   "channels" : {
     "beta" : "0.2.2-beta.1",
-    "stable" : "0.3.3"
+    "stable" : "0.3.4"
   },
   "releases" : [ {
+    "version" : "0.3.4",
+    "released" : "2026-12-15T01:47:08Z",
+    "exe" : {
+      "windows-x86_64" : {
+        "sha256" : "764bf650aef11a8a4619129e2eec28bcdb130cf88a4f8ec9d2c4ba2cd654e8eb",
+        "urls" : [ "https://github.com/cdpai/gate/releases/download/v0.3.4/cdpg.exe" ]
+      },
+      "macos-universal" : {
+        "sha256" : "4270e8df04cb3e896d9dacc50957cf7b6267afdc2f6b8a221598e2ad61f3b87f",
+        "urls" : [ "https://github.com/cdpai/gate/releases/download/v0.3.4/cdpg" ]
+      }
+    }
+  }, {
     "version" : "0.3.3",
     "released" : "2026-12-10T23:31:01Z",
     "exe" : {

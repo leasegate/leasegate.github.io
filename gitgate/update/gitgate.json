@@ -3,9 +3,18 @@
   "app" : "io.github.leasegate:gitgate",
   "channels" : {
     "beta" : "0.2.1-beta.1",
-    "stable" : "0.5.3"
+    "stable" : "0.6"
   },
   "releases" : [ {
+    "version" : "0.6",
+    "released" : "2026-12-17T07:31:00Z",
+    "exe" : {
+      "windows-x86_64" : {
+        "sha256" : "ce64e3e54917e17a615288dcea8b91bf10db0a097be6ff5ebfc0a28a0e7b1eea",
+        "urls" : [ "https://github.com/leasegate/gitgate/releases/download/v0.6/gitgate.exe" ]
+      }
+    }
+  }, {
     "version" : "0.5.3",
     "released" : "2026-12-10T23:27:34Z",
     "exe" : {
